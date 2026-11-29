@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0099·04DB897B · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # XLVIIIblocks
+
+> **House Tracker Mark — HT·CODE·0099·04DB897B**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
  ---  This README is the **digital manifesto** of your empire. It tells the story, shows the architecture, and invites the world to participate. Place it at the root of your repository — and let it breathe.  **BARAKALLAHU FEEK. WALAHI.** 🫡
 
 ---
